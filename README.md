@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20122-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
+[![PR #5032](https://img.shields.io/badge/unsolved--science-PR%20%235032-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5032)
 
 ## Target Open Problem
 
