@@ -1,0 +1,28 @@
+{
+  "title": "Complete Relational Characterization of Four Quantum-Group Equations from Nichita (2012) (Lean 4)",
+  "description": "<p>This work resolves the open problem in Section 4 (p. 36) of Florin F. Nichita, <em>Introduction to the Yang-Baxter Equation with Open Problems</em>, <em>Axioms</em> 1(1), pp. 33–37 (2012), DOI <code>10.3390/axioms1010033</code> (<code>FORM-20122</code>). Given a set A and binary relation R ⊆ A × A, Formula (4) defines S_R(u, v) = (u, v) if (u, v) ∈ R and (v, u) otherwise. Section 4 poses the study of relation-derived solutions S_R for four quantum-group equations: the Pentagonal, Long, Frobenius-separability (FS), and Yang-Baxter system (WXZ) equations.</p><p>For any type α (finite or infinite), we prove exact necessary and sufficient characterizations for all four equations alongside Hobby–Nichita Theorem 1 for YBE/QYBE. The first three equations are completely rigid: S_R solves the Pentagonal equation (standard or reversed, <code>pentagon_iff_eq_id</code>, <code>pentagonRev_iff_eq_id</code>) or the Long equation (<code>long_iff_eq_id</code>) iff S_R = id, and solves the FS equation (standard or dual, <code>fs_iff_id_or_twist</code>, <code>fsRev_iff_id_or_twist</code>) iff S_R = id or S_R = T (the twist map). In contrast, relation-derived Yang-Baxter systems form a rich class completely characterized in braid and QYBE forms by the Hobby–Nichita conditions on R_W, R_Z, a five-clause condition <code>WXCond</code> on (R_W, R_X), and its opposite-relation dual on (R_Z^op, R_X^op) (<code>braidYBSystem_iff</code>, <code>qYBSystem_iff</code>), with explicit non-trivial witnesses on <code>Fin 3</code> (where S_(R_X) fails YBE) and an involutive bijective witness on <code>Fin 4</code>.</p><p>Verified in <code>RelationQuantumEquations.lean</code> (976 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms and zero warnings, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/relation-quantum-equations-nichita-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "Yang-Baxter equation",
+    "Yang-Baxter systems",
+    "pentagonal equation",
+    "Frobenius-separability equation",
+    "quantum groups",
+    "binary relations"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/axioms1010033",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # FORM-20122: Complete Relational Characterization of Quantum-Group Equations (Nichita 2012)
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue.svg)](https://lean-lang.org/) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543102.svg)](https://doi.org/10.5281/zenodo.25543102)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![unsolved-science](https://img.shields.io/badge/unsolved--science-FORM--20122-informational.svg)](https://github.com/Okidoki9903/unsolved-science)
 [![PR #5032](https://img.shields.io/badge/unsolved--science-PR%20%235032-brightgreen.svg)](https://github.com/Okidoki9903/unsolved-science/pull/5032)
@@ -45,3 +45,9 @@ python verify_all.py
 ```
 
 Expected final output: `ALL CHECKS PASSED`.
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543102](https://doi.org/10.5281/zenodo.25543102)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543101](https://doi.org/10.5281/zenodo.25543101)
+- **Zenodo Record:** https://zenodo.org/record/25543102
